@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios Públicos | Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div>
+            <h2>💧 Servicios Públicos</h2>
+            <span>Registro Municipal de Tomas de Agua Rústicas</span>
+        </div>
+
+        <div class="usuario-box">
+            <span id="nombreUsuario"></span>
+            <button id="cerrarSesion" class="topbar-btn">
+    🚪 Salir
+</button>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <h1 class="page-title">Menú Principal</h1>
+
+        <div class="menu-grid">
+            <button class="menu-card" onclick="window.location.href='agregar-toma.html'">
+    <span class="menu-icon">➕</span>
+    <span>Agregar Toma</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='buscar-recibo.html'">
+    <span class="menu-icon">🔎</span>
+    <span>Buscar / Generar Recibo</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='corte-caja.html'">
+    <span class="menu-icon">💵</span>
+    <span>Corte de Caja</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='reportes-mensuales.html'">
+    <span class="menu-icon">📊</span>
+    <span>Reportes Mensuales</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='tomas-al-corriente.html'">
+    <span class="menu-icon">✅</span>
+    <span>Tomas al Corriente</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='tomas-con-retardo.html'">
+    <span class="menu-icon">⚠️</span>
+    <span>Tomas con Retardo</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='modificar-contrato.html'">
+    <span class="menu-icon">✏️</span>
+    <span>Modificar Contratos</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='cancelar-recibo.html'">
+    <span class="menu-icon">❌</span>
+    <span>Cancelar Recibo</span>
+</button>
+            <button class="menu-card" onclick="window.location.href='reimprimir-recibos.html'">
+    <span class="menu-icon">🖨️</span>
+    <span>Reimprimir Recibos</span>
+</button>
+            <button class="menu-card" onclick="generarBackup()">
+    <span class="menu-icon">💾</span>
+    <span>Generar Backup</span>
+</button>
+        </div>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="auth.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

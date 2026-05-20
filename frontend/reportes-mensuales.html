@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reportes Mensuales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div>
+        <h2>Servicios Públicos</h2>
+        <span>Reportes mensuales de tomas y pagos</span>
+    </div>
+    <button class="topbar-btn" onclick="window.location.href='dashboard.html'">
+    ⬅ Volver
+</button>
+</header>
+
+<main class="contenedor">
+    <h1>Reportes Mensuales</h1>
+
+    <div class="form-card">
+        <label>Año</label>
+        <input type="number" id="anio">
+
+        <label>Mes</label>
+        <select id="mes">
+            <option value="1">Enero</option>
+            <option value="2">Febrero</option>
+            <option value="3">Marzo</option>
+            <option value="4">Abril</option>
+            <option value="5">Mayo</option>
+            <option value="6">Junio</option>
+            <option value="7">Julio</option>
+            <option value="8">Agosto</option>
+            <option value="9">Septiembre</option>
+            <option value="10">Octubre</option>
+            <option value="11">Noviembre</option>
+            <option value="12">Diciembre</option>
+        </select>
+
+        <button id="btnReporte">Generar Reporte</button>
+    </div>
+
+    <div id="resultadoReporte"></div>
+</main>
+
+<script src="config.js"></script>
+<script src="auth.js"></script>
+<script src="form-navigation.js"></script>
+<script src="reportes-mensuales.js"></script>
+</body>
+</html>

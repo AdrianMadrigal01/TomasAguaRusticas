@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cancelar Recibo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div>
+        <h2>Servicios Públicos</h2>
+        <span>Cancelar recibos por folio</span>
+    </div>
+
+    <button class="topbar-btn" onclick="window.location.href='dashboard.html'">
+    ⬅ Volver
+</button>
+</header>
+
+<main class="contenedor">
+
+    <h1>Cancelar Recibo</h1>
+
+    <div class="form-card">
+
+        <label>Folio del recibo</label>
+        <input
+            type="text"
+            id="folio"
+            placeholder="Ejemplo: AG-2026-00002"
+        >
+
+        <button id="btnBuscar">
+            Buscar Recibo
+        </button>
+
+    </div>
+
+    <div id="resultado"></div>
+
+</main>
+
+<script src="config.js"></script>
+<script src="auth.js"></script>
+<script src="form-navigation.js"></script>
+<script src="cancelar-recibo.js"></script>
+
+</body>
+</html>

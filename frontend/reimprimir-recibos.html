@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reimprimir Recibos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div>
+        <h2>Servicios Públicos</h2>
+        <span>Buscar y reimprimir recibos generados</span>
+    </div>
+    <button class="topbar-btn" onclick="window.location.href='dashboard.html'">
+    ⬅ Volver
+</button>
+</header>
+
+<main class="contenedor">
+    <h1>Reimprimir Recibos</h1>
+
+    <div class="form-card">
+        <label>Buscar por folio, nombre, contrato o domicilio</label>
+        <input type="text" id="busqueda" placeholder="Ejemplo: AG-2026-00002, Juan, RUST-001">
+
+        <label>Filtrar por fecha de pago</label>
+        <input type="date" id="fecha">
+
+        <button id="btnBuscar">Buscar Recibos</button>
+    </div>
+
+    <div id="resultados"></div>
+</main>
+
+<script src="config.js"></script>
+<script src="auth.js"></script>
+<script src="form-navigation.js"></script>
+<script src="reimprimir-recibos.js"></script>
+</body>
+</html>

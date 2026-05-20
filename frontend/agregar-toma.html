@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agregar Toma</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div>
+        <h2>Servicios Públicos</h2>
+        <span>Agregar toma de agua rústica</span>
+    </div>
+    <button class="topbar-btn" onclick="window.location.href='dashboard.html'">
+    ⬅ Volver
+</button>
+</header>
+
+<main class="contenedor">
+    <h1>Agregar Toma</h1>
+
+    <form id="formToma" class="form-card">
+        <label>Nombre del contribuyente</label>
+        <input type="text" id="nombre_dueno" required>
+
+        <label>Número de contrato</label>
+        <input type="text" id="numero_contrato" required>
+
+        <label>Número predial</label>
+        <input type="text" id="numero_predial">
+
+        <label>Domicilio de la toma</label>
+        <input type="text" id="domicilio" required>
+
+        <label>Colonia</label>
+        <input type="text" id="colonia">
+
+        <label>Tipo de contrato</label>
+        <select id="tipo_contrato">
+            <option value="Rustica">Rústica</option>
+        </select>
+
+        <label>Fecha de registro</label>
+        <input type="date" id="fecha_registro" required>
+
+        <label>Observaciones</label>
+        <textarea id="observaciones"></textarea>
+
+        <button type="submit">Guardar Toma</button>
+    </form>
+
+    <div id="mensaje" class="mensaje"></div>
+</main>
+
+<script src="config.js"></script>
+<script src="auth.js"></script>
+<script src="form-navigation.js"></script>
+<script src="agregar-toma.js"></script>
+</body>
+</html>
